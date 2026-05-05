@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Servicios | Guitorant</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <nav id="navbar" class="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="navbar__logo" aria-label="Guitorant inicio">
+          <img src="assets/images/guitorant-logo.png" alt="G">
+          <span class="navbar__brand">uitorant</span>
+        </a>
+        <button
+          class="navbar__hamburger"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="navbar__links">
+          <li><a href="index.html">¿Por que Guitorant?</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="experiencia.html">Experiencia</a></li>
+          <li><a href="#contacto" class="navbar__cta">Contactar</a></li>
+        </ul>
+      </div>
+    </nav>
+    <main class="servicios">
+
+      <!-- ENCABEZADO -->
+      <section class="servicios__header section">
+        <div class="container servicios__header-inner">
+          <h2 class="servicios__title title-display">Soluciones digitales y estratégicas para restaurantes que quieren crecer</h2>
+          <p class="servicios__subtitle">Tu restaurante tiene potencial. Nosotros tenemos las herramientas para desbloquearlo. Desde tu presencia en internet hasta la rentabilidad de tu carta, cada servicio que ofrecemos está diseñado específicamente para el sector gastronómico. ¡Queremos verte crecer!</p>
+        </div>
+      </section>
+
+      <!-- ESTADÍSTICAS -->
+      <section class="servicios__stats">
+        <div class="container servicios__stats-inner">
+          <div class="stat">
+            <span class="stat__number">+65%</span>
+            <span class="stat__desc">crecerá la cantidad de visitas a tu negocio gracias a tu nueva página web</span>
+          </div>
+          <div class="stat stat--divider"></div>
+          <div class="stat">
+            <span class="stat__number">+40%</span>
+            <span class="stat__desc">tu rentabilidad mejorará aplicando ingeniería de menú profesional</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CARDS DE SERVICIOS -->
+      <section class="servicios__grid-section section">
+        <div class="container servicios__grid">
+
+          <article class="servicio-card" data-service="web">
+            <div class="servicio-card__content">
+              <h3 class="servicio-card__title title-display">Diseño de Página Web</h3>
+              <p class="servicio-card__desc">Un sitio web profesional diseñado exclusivamente para tu restaurante. Atrae más clientes, muestra tu menú y genera confianza desde el primer clic. Diseño personalizado, optimizado para Google y adaptado a celular, con un único pago y sin mensualidades.</p>
+              <button class="servicio-card__btn" onclick="toggleDetalle('web')">Quiero saber más</button>
+            </div>
+            <div class="servicio-card__detalle" id="detalle-web">
+              <div class="detalle__inner">
+                <h4 class="detalle__title title-display">Diseño de Página Web</h4>
+                <ul class="detalle__list">
+                  <li>✦ Diseño personalizado mobile-first</li>
+                  <li>✦ SEO local optimizado</li>
+                  <li>✦ Integración Google Maps y WhatsApp</li>
+                  <li>✦ Menú digital incluido</li>
+                  <li>✦ Formulario de contacto</li>
+                  <li>✦ Pago único — sin mensualidades</li>
+                </ul>
+                <p class="detalle__precio">Desde <span class="accent">$XXX.XXX COP</span></p>
+                <button class="btn btn--primary" onclick="toggleDetalle('web')">Cerrar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="servicio-card" data-service="ingenieria">
+            <div class="servicio-card__content">
+              <h3 class="servicio-card__title title-display">Ingeniería de Menú</h3>
+              <p class="servicio-card__desc">Aumenta la rentabilidad de tu restaurante sin cambiar tu cocina ni subir precios. Analizamos cada plato estratégicamente, reorganizamos tu carta y aplicamos psicología de precios para que vendas más de lo que más te deja.</p>
+              <button class="servicio-card__btn" onclick="toggleDetalle('ingenieria')">Quiero saber más</button>
+            </div>
+            <div class="servicio-card__detalle" id="detalle-ingenieria">
+              <div class="detalle__inner">
+                <h4 class="detalle__title title-display">Ingeniería de Menú</h4>
+                <ul class="detalle__list">
+                  <li>✦ Análisis de rentabilidad por plato</li>
+                  <li>✦ Clasificación estrella / caballo / rompecabezas / perro</li>
+                  <li>✦ Rediseño de carta con psicología de precios</li>
+                  <li>✦ Aplicación del Triángulo de Oro</li>
+                  <li>✦ Informe estratégico entregable</li>
+                </ul>
+                <p class="detalle__precio">Desde <span class="accent">$XXX.XXX COP</span></p>
+                <button class="btn btn--primary" onclick="toggleDetalle('ingenieria')">Cerrar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="servicio-card" data-service="rediseno">
+            <div class="servicio-card__content">
+              <h3 class="servicio-card__title title-display">Rediseño de Página Web</h3>
+              <p class="servicio-card__desc">¿Tu sitio web existe pero no te está generando clientes? Lo transformamos completamente. Estructura renovada, diseño moderno y rendimiento optimizado para que tu restaurante convierta visitas en reservas y pedidos reales.</p>
+              <button class="servicio-card__btn" onclick="toggleDetalle('rediseno')">Quiero saber más</button>
+            </div>
+            <div class="servicio-card__detalle" id="detalle-rediseno">
+              <div class="detalle__inner">
+                <h4 class="detalle__title title-display">Rediseño de Página Web</h4>
+                <ul class="detalle__list">
+                  <li>✦ Auditoría del sitio actual</li>
+                  <li>✦ Nueva arquitectura de información</li>
+                  <li>✦ Diseño moderno y responsive</li>
+                  <li>✦ Optimización de velocidad y SEO</li>
+                  <li>✦ Migración de contenido existente</li>
+                </ul>
+                <p class="detalle__precio">Desde <span class="accent">$XXX.XXX COP</span></p>
+                <button class="btn btn--primary" onclick="toggleDetalle('rediseno')">Cerrar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="servicio-card" data-service="chatbot">
+            <div class="servicio-card__content">
+              <h3 class="servicio-card__title title-display">Chatbot para WhatsApp</h3>
+              <p class="servicio-card__desc">Automatiza la atención al cliente de tu restaurante en WhatsApp. Responde preguntas frecuentes, gestiona pedidos y atiende a tus clientes las 24 horas sin intervención humana, para que tu equipo se enfoque en lo que realmente importa.</p>
+              <button class="servicio-card__btn" onclick="toggleDetalle('chatbot')">Quiero saber más</button>
+            </div>
+            <div class="servicio-card__detalle" id="detalle-chatbot">
+              <div class="detalle__inner">
+                <h4 class="detalle__title title-display">Chatbot para WhatsApp</h4>
+                <ul class="detalle__list">
+                  <li>✦ Respuestas automáticas 24/7</li>
+                  <li>✦ Gestión de pedidos y reservas</li>
+                  <li>✦ Preguntas frecuentes configuradas</li>
+                  <li>✦ Integración con tu menú digital</li>
+                  <li>✦ Panel de control incluido</li>
+                </ul>
+                <p class="detalle__precio">Desde <span class="accent">$XXX.XXX COP</span></p>
+                <button class="btn btn--primary" onclick="toggleDetalle('chatbot')">Cerrar</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+    <!-- FOOTER -->
+  </body>
+</html>
